@@ -53,3 +53,12 @@ python coach.py --mode score --type ps    # score mode, product sense
 ## Model
 
 Uses Claude Opus 4.6 via the Anthropic API.
+
+---
+
+## What I learned
+
+- **Frameworks only work if you internalise them.** Reading a framework and practicing it are completely different. Building a tool that forces you to go section by section — and pushes back when you skip steps — surfaced gaps that passive reading never would.
+- **The hardest part of PM interviews is specificity.** The coach mode revealed that most weak answers aren't wrong, they're just vague. "Improve engagement" vs "increase creator posts per week among users with fewer than 100 followers" — the difference is specificity, not insight.
+- **System prompts are product specs.** Writing the coach, demo, and score mode prompts was the same work as writing a PRD: define the behaviour, anticipate edge cases, test against real inputs, iterate. Prompt engineering is product work.
+- **Streaming makes CLI tools feel alive.** Switching to streamed API responses transformed the tool from "waiting for an answer" to "watching someone think." Small UX change, significant difference in feel.
